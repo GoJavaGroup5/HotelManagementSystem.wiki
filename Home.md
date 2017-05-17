@@ -1,1 +1,1 @@
-wiki[wiki](https://github.com/GoJavaGroup5/HotelManagementSystem/tree/master/src/main/java/JavaDoc)
+wiki[wiki](https://github.com/GoJavaGroup5/HotelManagementSystem/tree/master/docs)
